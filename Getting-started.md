@@ -10,6 +10,7 @@ These pages will hopefully help you to install the system for yourself. To get t
 * Curl
 * MySQL 5+
 * Tomcat 7
+* phpmyadmin
 
 This repository relies on several submodules and also upon the [solr configuration repository](https://github.com/findsorguk/findsorguk-solr). Follow these steps to get up and running:
 
