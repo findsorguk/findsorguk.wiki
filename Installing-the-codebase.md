@@ -24,9 +24,11 @@ Now we need to make sure a few folders exist and that permissions are correct. F
     sudo chmod 777 public_html/images
 
 Set the permissions for the cache folder:
+
     sudo chmod 777 app/cache/
 
 Set the owner for the folders to www-data (recursively):
+
     sudo chown -R www-data:www-data /var/www/finds.org.uk
 
 Now you need to install and set up the mysql database.
