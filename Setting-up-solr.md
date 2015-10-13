@@ -8,5 +8,15 @@ Once you have Tomcat installed, go to your tomcat application manager page. Once
     sudo mv solr.xml oldSolr.xml
     sudo cp findsorguk/solr.xml.template  findsorguk/solr.xml
     sudo chown -R tomcat7:tomcat7 findsorguk
+    sudo nano /var/lib/tomcat7/conf/Catalina/localhost/solr.xml
+
+When editing the last file, you now need to make sure some variables are set correctly (see [solr wiki for help](https://wiki.apache.org/solr/SolrTomcat#Configuring_Solr_Home_with_JNDI)):
+
+1. Context: docBase should be set to "/var/solr/solr.war"
+2. Environment: name should be set to "solr/home", value="var/solr"
+
+Now you have done all of this, restart tomcat7 and it should all be working!
+
+    sudo service tomcat7 restart
 
 You should now have the solr configs set up. You now need to configure the vhosts if you are planning on doing this.
