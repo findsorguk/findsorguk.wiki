@@ -9,5 +9,6 @@ These pages will hopefully help you to install the system for yourself. To get t
 * PDO
 * Curl
 * MySQL 5+
+* Tomcat 7
 
 This repository relies on several submodules and also upon the [solr configuration repository](https://github.com/findsorguk/findsorguk-solr) 
