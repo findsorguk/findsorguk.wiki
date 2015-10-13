@@ -31,4 +31,4 @@ Set the owner for the folders to www-data (recursively):
 
     sudo chown -R www-data:www-data /var/www/finds.org.uk
 
-Now you need to install and set up the mysql database.
+Now you need to install and set up the [mysql database](https://github.com/findsorguk/findsorguk/wiki/Installing-and-populating-the-mysql-database).
