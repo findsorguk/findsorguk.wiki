@@ -57,4 +57,4 @@ These variables above allow your system to work. If you want to use the full arr
 
     sudo nano /app/config/webservices.ini
 
-You then will need to set up the correct passwords, tokens and usernames to get this working. Now you have done this, configure Solr.
+You then will need to set up the correct passwords, tokens and usernames to get this working. Now you have done this, configure [solr](https://github.com/findsorguk/findsorguk/wiki/Setting-up-solr).
