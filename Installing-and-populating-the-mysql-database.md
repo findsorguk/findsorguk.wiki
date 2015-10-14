@@ -1,10 +1,18 @@
-After installing the source code, you now need to install and populate the MySQL database. Let's assume you have phpmyadmin installed and now follow these steps:
+After installing the source code, you now need to install and populate the MySQL database.
 
 * Create your database with utf8-unicode-ci as the collation to ensure all the character sets work properly. 
 * Within the source code folder for the project you will find a folder labelled SQL. You will need to import the file named database.sql. This creates the structure for the database.
 * After running this, you will need to import the dropdown structure and lookup tables for the project. So you now need to import the file labelled populateTables.sql. This is quite large, so you may need to do this via the command line interface. 
 
 For example:
+
+    myql -u username -p
+    
+At the command prompt type:
+
+    create database databasename;
+
+Then import data:
 
     mysql -u username -p databasename < database.sql    
     mysql -u username -p databasename < populateTables.sql
