@@ -5,12 +5,14 @@ Once you have Tomcat installed, go to your tomcat application manager page. Once
     sudo mkdir /var/solr/
     cd /var/solr/
     sudo git clone https://github.com/findsorguk/findsorguk-solr.git findsorguk
-    sudo mv solr.xml oldSolr.xml
-    sudo cp findsorguk/solr.xml.template  findsorguk/solr.xml
+    sudo cp findsorguk/solr.xml.template  /var/solr/solr.xml
     sudo chown -R tomcat7:tomcat7 findsorguk
     sudo nano /var/lib/tomcat7/conf/Catalina/localhost/solr.xml
+    cd /var/solr/lib
+    sudo wget http://central.maven.org/maven2/org/apache/solr/solr-dataimporthandler/4.2.1/solr-dataimporthandler-4.2.1.jar
+    sudo service tomcat7 restart
 
-When editing the last file, you now need to make sure some variables are set correctly (see [solr wiki for help](https://wiki.apache.org/solr/SolrTomcat#Configuring_Solr_Home_with_JNDI)):
+When editing /var/lib/tomcat7/conf/Catalina/localhost/solr.xml, you now need to make sure some variables are set correctly (see [solr wiki for help](https://wiki.apache.org/solr/SolrTomcat#Configuring_Solr_Home_with_JNDI)):
 
 1. Context: docBase should be set to "/var/solr/solr.war"
 2. Environment: name should be set to "solr/home", value="var/solr"
