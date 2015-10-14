@@ -17,4 +17,4 @@ Then import data:
     mysql -u username -p databasename < database.sql    
     mysql -u username -p databasename < populateTables.sql
 
-If these commands run successfully, you will now have the database structure. You now need to configure the variables for the site to run.
+If these commands run successfully, you will now have the database structure. You now need to [configure the variables](https://github.com/findsorguk/findsorguk/wiki/Configuring-the-system) for the site to run.
