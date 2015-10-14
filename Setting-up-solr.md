@@ -2,7 +2,13 @@ The system relies on Solr for the search indexes and for the fast and efficient 
 
 Once you have Tomcat installed, go to your tomcat application manager page. Once there look for the section labelled war file to deploy. Click choose file and find your downloaded war file. Once found click deploy. You should now have solr installed on your box. You now need to get the solr config files into your system.
 
+    cd /home/{username}
+    wget https://archive.apache.org/dist/lucene/solr/4.2.1/solr-4.2.1.zip 
+    unzip solr-4.2.1.zip
+    sudo mv /home/{username}/solr-4.2.1 solr
     sudo mkdir /var/solr/
+    sudo cp -r solr/dist/solr.war /var/solr/
+    sudo cp -r solr/dist/lib/ /var/solr/lib 
     cd /var/solr/
     sudo git clone https://github.com/findsorguk/findsorguk-solr.git findsorguk
     sudo cp findsorguk/solr.xml.template  /var/solr/solr.xml
