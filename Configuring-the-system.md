@@ -4,7 +4,7 @@ You now need to set up the .ini files that configure and control the system. To 
     sudo cp app/config/webservices.ini.template webservices.ini
     sudo cp app/config/config.ini.template config.ini
 
-You will also need to decide whether your application is running in development or production. By default the site is set to production (probably bad!). This is set by a line in the .htaccess file:
+You will also need to decide whether your application is running in development or production. By default the site is set to production (probably bad!). This is set by a line in the [.htaccess](https://github.com/findsorguk/findsorguk/blob/master/public_html/.htaccess#L1) file:
 
     SetEnv APPLICATION_ENV production
 
