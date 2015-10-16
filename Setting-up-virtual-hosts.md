@@ -46,7 +46,11 @@ Then find the ip address of your machine (either localhost or the ip address of 
 
 Add the entry for your host:
 
-    127.0.0.1     domain you choose
+    127.0.0.1     domain you chose
+
+For example:
+ 
+    127.0.0.1     finds.dev
 
 Then enable and restart apache:
 
