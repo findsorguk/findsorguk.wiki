@@ -8,9 +8,9 @@ For example:
 
     myql -u username -p
     
-At the command prompt type:
+At the command prompt type (replacing databasename with an appropriate name):
 
-    create database databasename;
+    CREATE DATABASE databasename CHARACTER SET utf8 COLLATE utf8_general_ci;
 
 Then import data:
 
@@ -18,3 +18,5 @@ Then import data:
     mysql -u username -p databasename < populateTables.sql
 
 If these commands run successfully, you will now have the database structure. You now need to [configure the variables](https://github.com/findsorguk/findsorguk/wiki/Configuring-the-system) for the site to run.
+
+You should create a user with the correct privileges for the database and use this. *Do not run as root user*. If using the solr dataimporter, you should create a user with SELECT privileges only.
