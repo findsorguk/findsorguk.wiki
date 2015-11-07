@@ -1,6 +1,6 @@
 The system relies on Solr for the search indexes and for the fast and efficient running. To get this working, you will need to have Solr installed on your box. The easiest way to do this, is via the deployment of a .war file off a tomcat7 installation ([follow these instructions to install Tomcat](https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get)). We use Solr 4.2 which can be downloaded from the [archives](https://archive.apache.org/dist/lucene/solr/4.2.0/), uncompress your folder of choice and then look for the war file (possibly in the dist subfolder). You will need this in a minute. 
 
-Once you have Tomcat installed, go to your tomcat application manager page. If you are unsure of what to log in with, you may need to set up a user in which case, edit:
+With Tomcat installed, go to your tomcat application manager page. If you are unsure of what to log in with, you may need to set up a user in which case, edit:
 
     sudo nano /etc.tomcat7/tomcat-users.xml
 
