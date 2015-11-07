@@ -1,6 +1,18 @@
-The system relies on Solr for the search indexes and for the fast and efficient running. To get this working, you will need to have Solr installed on your box. The easiest way to do this, is via the deployment of a .war file off a tomcat7 installation ([follow these instructions to install Tomcat](https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get)). We use Solr 4.2 which can be downloaded from the [archives ](https://archive.apache.org/dist/lucene/solr/4.2.0/), uncompress you folder of choice and then look for the war file. You will need this in a minute. 
+The system relies on Solr for the search indexes and for the fast and efficient running. To get this working, you will need to have Solr installed on your box. The easiest way to do this, is via the deployment of a .war file off a tomcat7 installation ([follow these instructions to install Tomcat](https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get)). We use Solr 4.2 which can be downloaded from the [archives](https://archive.apache.org/dist/lucene/solr/4.2.0/), uncompress your folder of choice and then look for the war file (possibly in the dist subfolder). You will need this in a minute. 
 
-Once you have Tomcat installed, go to your tomcat application manager page. Once there look for the section labelled war file to deploy. Click choose file and find your downloaded war file. Once found click deploy. You should now have solr installed on your box. You now need to get the solr config files into your system.
+Once you have Tomcat installed, go to your tomcat application manager page. 
+
+You may need to set up a user which, if necessary, edit:
+
+    sudo nano /etc.tomcat7/tomcat-users.xml
+
+and add something like the following within the <tomcat-users> tags:
+
+    <role rolename="manager"/>
+    <role rolename="admin"/>
+    <user username="admin" password="admin" roles="admin,manager"/>
+
+Once on the admin page, look for the section labelled war file to deploy. Click choose file and find your downloaded war file. Once found click deploy. You should now have solr installed on your box. You now need to get the solr config files into your system.
 
     cd /home/{username}
     wget https://archive.apache.org/dist/lucene/solr/4.2.1/solr-4.2.1.zip 
