@@ -25,6 +25,7 @@ Now we need to make sure a few folders exist and that permissions are correct. F
 
 Set the permissions for the cache folder:
 
+    sudo mkdir app/cache
     sudo chmod 777 app/cache/
 
 Set the owner for the folders to www-data (recursively):
