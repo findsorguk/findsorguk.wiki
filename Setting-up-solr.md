@@ -12,6 +12,10 @@ and add something like the following within the <tomcat-users> tags:
     <role rolename="admin"/>
     <user username="admin" password="admin" roles="admin,manager"/>
 
+then, 
+
+    sudo service tomcat7 restart
+
 Once on the admin page, look for the section labelled war file to deploy. Click choose file and find your downloaded war file. Once found click deploy. You should now have solr installed on your box. You now need to get the solr config files into your system.
 
     cd /home/{username}
