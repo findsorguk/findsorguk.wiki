@@ -10,9 +10,13 @@ You will also need to decide whether your application is running in development 
 
 You will now need to use your favourite text editor to edit these files. For example using nano below:
 
+    sudo nano [filepath]
+
+Let's start with the application.ini file:
+
     sudo nano app/config/application.ini
 
-You now need to edit a few variables to allow the application to connect to the mysql database, look for the array variable [development] or [production] for where you will start editing (based on your SetEnv choice):
+Next, edit a few variables to allow the application to connect to the mysql database, look for the array variable [development] or [production] for where you will start editing (based on your SetEnv choice earlier):
 
     resources.db.adapter = "PDO_MYSQL"
     resources.db.params.host = "hostname where database is installed eg localhost"
@@ -21,15 +25,15 @@ You now need to edit a few variables to allow the application to connect to the 
     resources.db.params.charset = "utf8"
     resources.db.params.dbname = "the database name that you created in the previous section"
 
-**As you are probably not using SSL** you also need to edit line 195 of the application.ini file changing the variable from all to match the below:
+**As you are probably not using SSL** you also need to edit line 195 of the file, changing the variable from all to match the below:
 
     ssl.modules.require_ssl = '';
 
-Now you need to edit the config file:
+Time to move onto the config.ini file.
 
-    sudo nano app/config/application.ini
+    sudo nano app/config/config.ini
 
-Once you have issued the above command, there is lots to edit, Unless you have multiple solr servers, they are all set to the same variables:
+Unless you have multiple solr servers, they are all set to the same variables:
 
     form.salt = a random phrase for security
     siteurl = the url you will use for the site
@@ -50,6 +54,9 @@ Once you have issued the above command, there is lots to edit, Unless you have m
     solr.grendel.port = 8080 or 8983
     solr.schema.path = /var/solr/findsorguk/solr/
     solr.schema.file = /conf/schema.xml
+
+    and near the bottom,
+
     auth.salt = a random phrase for security
     email = false
 
