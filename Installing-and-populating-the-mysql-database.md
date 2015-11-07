@@ -11,6 +11,7 @@ For example:
 At the command prompt type (replacing databasename with an appropriate name):
 
     CREATE DATABASE databasename CHARACTER SET utf8 COLLATE utf8_general_ci;
+    quit
 
 Then import data:
 
