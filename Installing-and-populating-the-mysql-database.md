@@ -6,7 +6,7 @@ After installing the source code, you now need to install and populate the MySQL
 
 For example:
 
-    myql -u username -p
+    mysql -u username -p
     
 At the command prompt type (replacing databasename with an appropriate name):
 
